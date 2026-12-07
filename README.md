@@ -32,7 +32,6 @@ Todas las fotos vienen de Wikimedia Commons, con licencia libre. Las fotos de ar
 - Estadio Monumental, Buenos Aires, Argentina: Fulviusbsas · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:RiverPlateStadium.jpg
 - Estadio Monumental, Buenos Aires, Argentina: Phill ad · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Torcedores_do_Botafogo_no_Monumental_de_N%C3%BA%C3%B1ez.jpg
 - Garrincha en el Monumental, Buenos Aires, Argentina: Unknown authorUnknown author · Public domain · https://commons.wikimedia.org/wiki/File:Garrincha_in_Botafogo_2-0_Barcelona,_1964,_Monumental_de_N%C3%BA%C3%B1ez.jpg
-- La Bombonera, Buenos Aires, Argentina: Rodrigo Gianesi from Campinas - SP, Brasil · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Garra_Blanca_en_Bombonera.jpg
 - Maracanã, Río de Janeiro, Brasil: Arne Müseler · CC BY-SA 3.0 de · https://commons.wikimedia.org/wiki/File:Maracana_2022.jpg
 - Mineirão, Belo Horizonte, Brasil: Donatas Dabravolskas · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto_-_Belo_Horizonte_-_20250409150611.jpg
 - Mineirão, Belo Horizonte, Brasil: Eduardo Gabão · CC BY-SA 4.0 · https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Governador_Magalh%C3%A3es_Pinto_%C3%A0_noite.jpg

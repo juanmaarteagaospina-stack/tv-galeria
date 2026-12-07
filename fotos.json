@@ -351,33 +351,6 @@
   "skip": false
  },
  {
-  "src": "fotos/f28.jpg",
-  "mode": "day",
-  "name": "La Bombonera",
-  "place": "Buenos Aires, Argentina",
-  "year": "1940",
-  "team": "",
-  "author": "Gonzaloges",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File:Hinchada_de_Boca_desplegando_sus_telones.JPG",
-  "w": 2560,
-  "skip": true,
-  "pendiente": true
- },
- {
-  "src": "fotos/f29.jpg",
-  "mode": "night",
-  "name": "La Bombonera",
-  "place": "Buenos Aires, Argentina",
-  "year": "1940",
-  "team": "",
-  "author": "Rodrigo Gianesi from Campinas - SP, Brasil",
-  "license": "CC BY 2.0",
-  "page": "https://commons.wikimedia.org/wiki/File:Garra_Blanca_en_Bombonera.jpg",
-  "w": 3840,
-  "skip": false
- },
- {
   "src": "fotos/f30.jpg",
   "mode": "day",
   "name": "Maracanã",
