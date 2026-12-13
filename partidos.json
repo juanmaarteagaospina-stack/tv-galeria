@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13 04:26",
+ "actualizado": "2026-12-13 21:33",
  "proximos": [
   {
    "idEvent": "2646263",
@@ -68,11 +68,11 @@
    "strDescriptionEN": "",
    "strHomeTeam": "Arsenal",
    "strAwayTeam": "Bournemouth",
-   "intHomeScore": null,
+   "intHomeScore": "4",
    "intHomeScoreExtra": null,
    "intAwayScoreExtra": null,
    "intRound": "15",
-   "intAwayScore": null,
+   "intAwayScore": "1",
    "intSpectators": null,
    "strOfficial": "",
    "strWeather": "",
@@ -101,7 +101,7 @@
    "strMap": null,
    "strTweet1": "",
    "strVideo": "",
-   "strStatus": "NS",
+   "strStatus": "FT",
    "strPostponed": "no",
    "strLocked": "unlocked"
   },
