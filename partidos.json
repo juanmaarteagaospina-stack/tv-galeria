@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19 17:04",
+ "actualizado": "2026-12-19 21:17",
  "proximos": [
   {
    "idEvent": "2506329",
@@ -16,11 +16,11 @@
    "strDescriptionEN": "",
    "strHomeTeam": "Barcelona",
    "strAwayTeam": "Real Sociedad",
-   "intHomeScore": null,
+   "intHomeScore": "2",
    "intHomeScoreExtra": null,
    "intAwayScoreExtra": null,
    "intRound": "17",
-   "intAwayScore": null,
+   "intAwayScore": "0",
    "intSpectators": null,
    "strOfficial": "",
    "strWeather": "",
@@ -49,7 +49,7 @@
    "strMap": null,
    "strTweet1": "",
    "strVideo": "",
-   "strStatus": "NS",
+   "strStatus": "2H",
    "strPostponed": "no",
    "strLocked": "unlocked"
   },
