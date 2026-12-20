@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20 12:14",
+ "actualizado": "2026-12-20 17:24",
  "proximos": [
   {
    "idEvent": "2506343",
@@ -120,11 +120,11 @@
    "strDescriptionEN": "",
    "strHomeTeam": "Arsenal",
    "strAwayTeam": "Manchester United",
-   "intHomeScore": null,
+   "intHomeScore": "2",
    "intHomeScoreExtra": null,
    "intAwayScoreExtra": null,
    "intRound": "16",
-   "intAwayScore": null,
+   "intAwayScore": "1",
    "intSpectators": null,
    "strOfficial": "",
    "strWeather": "",
@@ -153,7 +153,7 @@
    "strMap": null,
    "strTweet1": "",
    "strVideo": "",
-   "strStatus": "NS",
+   "strStatus": "HT",
    "strPostponed": "no",
    "strLocked": "unlocked"
   },
