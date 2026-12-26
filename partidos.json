@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26 13:00",
+ "actualizado": "2026-12-26 21:49",
  "proximos": [
   {
    "idEvent": "2661531",
@@ -224,11 +224,11 @@
    "strDescriptionEN": "",
    "strHomeTeam": "Newcastle United",
    "strAwayTeam": "Manchester City",
-   "intHomeScore": null,
+   "intHomeScore": "1",
    "intHomeScoreExtra": null,
    "intAwayScoreExtra": null,
    "intRound": "17",
-   "intAwayScore": null,
+   "intAwayScore": "2",
    "intSpectators": null,
    "strOfficial": "",
    "strWeather": "",
@@ -257,7 +257,7 @@
    "strMap": null,
    "strTweet1": "",
    "strVideo": "",
-   "strStatus": "NS",
+   "strStatus": "2H",
    "strPostponed": "no",
    "strLocked": "unlocked"
   }
